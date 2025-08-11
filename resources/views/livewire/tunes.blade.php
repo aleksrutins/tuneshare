@@ -13,4 +13,6 @@ state(['tunes' => fn () => Auth::user()->tunes()->get()])
         {{ $tune->name }}
     </div>
 @endforeach
+
+<flux:button>Add New</flux:button>
 </div>
